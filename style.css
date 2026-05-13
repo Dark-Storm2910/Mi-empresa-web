@@ -1,0 +1,125 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* HEADER */
+header{
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAV */
+nav{
+    margin-top: 15px;
+}
+
+/* ENLACES */
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px 15px;
+    border: 2px solid white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+nav a:hover{
+    background-color: white;
+    color: #1e3a8a;
+    cursor: pointer;
+}
+
+/* TITULOS */
+h1{
+    font-size: 36px;
+}
+
+h2{
+    font-size: 28px;
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* MAIN FLEXBOX */
+main{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+/* ARTICLE */
+article{
+    flex: 3;
+    background-color: white;
+    border: 2px solid #ccc;
+    padding: 20px;
+    margin: 10px;
+    width: 70%;
+    border-radius: 10px;
+}
+
+/* SECTION */
+section{
+    border: 2px solid #1e3a8a;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* PARRAFOS */
+p{
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* ASIDE */
+aside{
+    flex: 1;
+    background-color: white;
+    border: 2px solid #ccc;
+    padding: 20px;
+    margin: 10px;
+    width: 30%;
+    border-radius: 10px;
+}
+
+/* BOTON */
+.boton{
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.boton:hover{
+    background-color: #2563eb;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer{
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
